@@ -234,8 +234,9 @@ function toast(msg) { const e = $('#toast'); e.textContent = msg; e.hidden = fal
 // =====================================================================
 function dnesnyIndex() {
   const d = dnes();
-  for (const [wi, w] of plan.weeks.entries()) for (const [di, dy] of w.days.entries()) if (dy.date === d) return [wi, di];
-  return d < plan.weeks[0].days[0].date ? [0, 0] : [plan.weeks.length - 1, plan.weeks.at(-1).days.length - 1]; // mimo plánu
+  // dnešok, inak najbližší ďalší deň v pláne (pred štartom, voľné dni cez Vianoce)
+  for (const [wi, w] of plan.weeks.entries()) for (const [di, dy] of w.days.entries()) if (dy.date >= d) return [wi, di];
+  return [plan.weeks.length - 1, plan.weeks.at(-1).days.length - 1]; // po konci plánu
 }
 const aktDen = () => plan.weeks[stav.week].days[stav.day];
 function aktCvik(day) {
@@ -331,7 +332,7 @@ document.addEventListener('click', e => {
   if (!plan) return;
   const el = sel => e.target.closest(sel);
   if (stav.view === 'plan') {
-    if (el('[data-w]')) { stav.week = +el('[data-w]').dataset.w; stav.planOpen = null; return kresliPlan(); }
+    if (el('[data-w]')) { stav.week = +el('[data-w]').dataset.w; stav.day = 0; stav.exId = null; stav.planOpen = null; return kresliPlan(); }
     if (el('[data-open]')) { stav.day = +el('[data-open]').dataset.open; stav.exId = null; return prepni('trening'); }
     if (el('[data-d]')) { const i = +el('[data-d]').dataset.d; stav.planOpen = stav.planOpen === i ? null : i; return kresliPlan(); }
   }
@@ -385,7 +386,7 @@ function kresliPlan() {
     <div class="dim"><b style="color:var(--text)">${h(w.phase)}</b> · ${datSk(w.startDate)}–${datSk(w.endDate)}<br>${h(w.note)}</div>`;
   html += w.days.map((x, i) => {
     const s = stavDna(x);
-    return `<button class="day${x.date === d0 ? ' today' : ''}${stav.planOpen === i ? ' open' : ''}" data-d="${i}"><span class="wd t-${h(x.type)}">${DNI[i]}</span>
+    return `<button class="day${x.date === d0 ? ' today' : ''}${stav.planOpen === i ? ' open' : ''}" data-d="${i}"><span class="wd t-${h(x.type)}">${DNI[x.dayIndex]}</span>
       <span>${h(x.title)}<span class="dim">${datSk(x.date)}${x.timeHint && x.timeHint !== '—' ? ' · ' + h(x.timeHint) : ''}</span></span>
       <span class="badge ${s}">${{ none: '–', half: 'rozpracované', full: 'hotovo' }[s]}</span></button>${stav.planOpen === i ? zoznamDna(x, i) : ''}`;
   }).join('');
@@ -469,7 +470,7 @@ function pokrokSila(p) {
     html += `<div class="card lift"><div class="r"><div><small>${h(c.ex.name.replace(/^TEST – /, ''))} · e1RM</small><div class="big tn">${posl ? Math.round(posl.real.e) + ' kg' : '–'}</div></div>
       ${delta != null ? `<span class="up ${delta > 0 ? 'plus' : delta < 0 ? 'minus' : ''}">${delta > 0 ? '▲ +' : delta < 0 ? '▼ ' : ''}${fmt(Math.round(delta * 10) / 10)} kg</span>` : posl ? '' : '<span class="up">zatiaľ bez zápisu</span>'}</div>
       ${graf(c.tyz.map(t => t.real?.e ?? null), c.tyz.map(t => t.planE))}
-      <div class="wkt tn" style="--n:${c.tyz.length}">${c.tyz.map((t, i) => `<div class="${t.real ? 'on' : ''}">T${i + 1}<b>${t.real ? `${fmt(t.real.kg)}×${t.real.r}` : '–'}</b>${h([...new Set(t.plan)].join(' / '))}</div>`).join('')}</div></div>`;
+      <div class="wkt tn" style="--n:${Math.min(4, c.tyz.length)}">${c.tyz.map((t, i) => `<div class="${t.real ? 'on' : ''}">T${i + 1}<b>${t.real ? `${fmt(t.real.kg)}×${t.real.r}` : '–'}</b>${h([...new Set(t.plan)].join(' / '))}</div>`).join('')}</div></div>`;
   }
   return html;
 }
