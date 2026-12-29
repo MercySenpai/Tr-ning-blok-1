@@ -103,6 +103,9 @@ summary::after { content:"＋"; margin-left:auto; color:var(--faint); }
 details[open] summary::after { content:"－"; }
 details > div { font-size:14px; color:var(--text2); padding:0 0 12px; white-space:pre-line; }
 
+.ranna { margin:0; padding-left:22px; white-space:normal; } .ranna li { margin:7px 0; }
+details p { margin:4px 0 8px; white-space:normal; }
+
 /* veľké tlačidlo dole */
 #cta { position:fixed; left:16px; right:16px; bottom:calc(var(--nav) + 12px + env(safe-area-inset-bottom)); z-index:8;
   max-width:528px; margin:0 auto; min-height:64px; border-radius:20px; background:var(--p); color:#fff;

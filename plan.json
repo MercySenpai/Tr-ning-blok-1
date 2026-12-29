@@ -1,22 +1,7 @@
 {
   "meta": {
-    "title": "Blok 2 – Sila",
     "athlete": "Sebastian",
-    "version": "2026-12-05",
-    "bodyweightKg": 85.0,
-    "startDate": "2026-12-07",
-    "endDate": "2027-01-31",
-    "e1RM_kg": {
-      "BP": 88.0,
-      "SQ": 107.7,
-      "OHP": 48.0,
-      "DL": 139.75,
-      "DIP": 120.0,
-      "PU": 104.8,
-      "HPC": 70.0,
-      "PP": 55.2
-    },
-    "e1RM_note": "Odhad maxima na 1 opak. (Epley s RIR). DIP a PU = celková záťaž telo + váha. DL = klasický mŕtvy ťah.",
+    "bodyweightKg": 81.0,
     "heartRate": {
       "zone2": "118–138 tep/min",
       "intervals": "167–177 tep/min"
@@ -47,25 +32,39 @@
       "duration_hr": "Minúty + priemerný tep",
       "check": "Len hotovo / nehotovo"
     },
+    "title": "Blok 2 – Sila",
+    "version": "2026-12-28",
+    "startDate": "2026-12-21",
+    "endDate": "2027-01-31",
+    "e1RM_kg": {
+      "BP": 100.0,
+      "SQ": 115.0,
+      "OHP": 58.3,
+      "DL": 165.0,
+      "DIP": 128.0,
+      "PU": 102.4,
+      "HPC": 70.0,
+      "PP": 67.0
+    },
+    "e1RM_note": "Odhad maxima na 1 opak. (Epley s RIR). DIP a PU = celková záťaž telo + váha. DL = klasický mŕtvy ťah.",
     "rules": [
       "A1/A2 = striedanie. Pri KONTRASTE (ťažký cvik → výbušný cvik) ide výbušný cvik 30–60 s po ťažkej sérii, potom plná pauza.",
       "RIR = koľko opakovaní ostalo v zásobe. V Bloku 2 nikdy RIR 0 na hlavných cvikoch.",
       "Hlavné cviky: všetky série o 2+ opak. ľahšie ako cieľ → nabudúce +2,5 kg (mŕtvy ťah +5 kg). Prvá séria o 2+ ťažšia → −5 %.",
       "Doplnkové cviky = udržiavanie: horný počet opak. pri cieľovom RIR → pridaj krok.",
-      "Nohy: max. 7 ťažkých sérií týždenne (mŕtvy ťah + drep), drep nikdy do zlyhania.",
+      "Nohy: ťažký drep 1× týždenne (Ut) + mŕtvy ťah, spolu max. 8–9 ťažkých sérií. Žiadne výpady ani leg press navyše.",
       "Kondícia nikdy v deň výbušného tréningu (Ut, Pi).",
       "Pondelok večer box – po rannom tréningu sa poriadne najedz.",
-      "Vianoce (T3–T4): 2 tréningy stačia, nič nedobiehaj.",
       "Spánok < 6 h alebo choroba → len výbušný a hlavný cvik."
     ]
   },
   "weeks": [
     {
       "week": 1,
-      "phase": "Sila 1 – nábeh",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-13",
-      "note": "Prechod zo 6–8 opak. na 4–5. Prvý týždeň over váhy (najmä mŕtvy ťah): ak je prvá séria o 2+ opak. ľahšia/ťažšia ako cieľový RIR, uprav o 5 %.",
+      "phase": "Sila 1",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "note": "Hotovo (opakovaný T1, 21.–27. 12.).",
       "days": [
         {
           "weekday": "Pondelok",
@@ -73,6 +72,23 @@
           "type": "upper",
           "timeHint": "Dopoludnia / po škole. Večer box – technika.",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "warmup_upper",
               "label": "0",
@@ -97,7 +113,7 @@
               "category": "main",
               "sets": 4,
               "reps": 5,
-              "weightKg": 67.5,
+              "weightKg": 77.5,
               "weightType": "barbell_total",
               "targetRIR": "2–3",
               "tempo": "2-1-X",
@@ -107,7 +123,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.78,
-              "warmupSets": "20×8 · 30×5 · 45×3 · 55×2 · 60×1",
+              "warmupSets": "20×8 · 35×5 · 50×3 · 62.5×2 · 70×1",
               "supersetGroup": "A"
             },
             {
@@ -219,7 +235,7 @@
             }
           ],
           "dayIndex": 0,
-          "date": "2026-12-07"
+          "date": "2026-12-21"
         },
         {
           "weekday": "Utorok",
@@ -227,6 +243,23 @@
           "type": "lower",
           "timeHint": "9:00–10:00 alebo popoludní",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "warmup_lower",
               "label": "0",
@@ -262,62 +295,80 @@
               "isTest": false
             },
             {
-              "id": "deadlift",
-              "label": "A",
-              "name": "Deadlift (trap bar alebo klasický)",
+              "id": "squat",
+              "label": "A1",
+              "name": "Back squat (sila)",
               "category": "main",
               "sets": 4,
               "reps": 5,
-              "weightKg": 110.0,
+              "weightKg": 90.0,
               "weightType": "barbell_total",
               "targetRIR": "2–3",
               "tempo": "2-0-X",
-              "restSec": 180,
-              "restText": "3 min",
-              "cues": "Trap bar (ak je) alebo klasický mŕtvy ťah. Tyč nad stredom chodidla, lopatky nad tyčou, chrbát neutrálne, „vytlač zem“ nohami. Každé opakovanie z mŕtveho bodu (reset na zemi). Bez trhačiek, kým úchop drží – grip navyše.",
-              "logMode": "weight_reps_rir",
-              "isTest": false,
-              "pctE1RM": 0.78,
-              "warmupSets": "60×8 · 60×5 · 72.5×3 · 87.5×2 · 100×1",
-              "note": "Ak používaš trap bar, prvý týždeň over váhu – trap bar býva o 5–10 % silnejší. Zapíš, ktorú tyč používaš."
-            },
-            {
-              "id": "squat",
-              "label": "B1",
-              "name": "Back squat (udržiavanie)",
-              "category": "main",
-              "sets": 2,
-              "reps": 3,
-              "weightKg": 85.0,
-              "weightType": "barbell_total",
-              "targetRIR": "3–4",
-              "tempo": "2-0-X",
               "restSec": 30,
-              "restText": "30 s → B2",
-              "cues": "Nohy len udržiavame: hĺbka aspoň paralela, hore výbušne, NIKDY do zlyhania (RIR ≥ 3).",
+              "restText": "30 s → A2",
+              "cues": "RIR = TECHNICKÁ rezerva: počítaj len opakovania, ktoré by si dal bez prehnutia/zaguľatenia chrbta. Pred každým opakovaním nádych do brucha a zaťať. Pohľad 2–3 m pred seba. Hĺbka aspoň paralela, kolená smerom špičiek, brucho zaťaté. Dole kontrolovane, hore čo najrýchlejšie. Nie do zlyhania – drž cieľový RIR.",
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.78,
-              "warmupSets": "42.5×5 · 65×3",
-              "supersetGroup": "B"
+              "warmupSets": "20×8 · 40×5 · 57.5×3 · 72.5×2 · 80×1",
+              "supersetGroup": "A",
+              "note": "Ťažký drep raz týždenne. Nohy rastú hlavne z objemu – tu je málo sérií a málo opakovaní, takže rastie sila."
             },
             {
               "id": "squatjump",
-              "label": "B2",
+              "label": "A2",
               "name": "Squat jump – KONTRAST",
               "category": "power",
-              "sets": 2,
+              "sets": 4,
               "reps": 3,
               "weightKg": null,
               "weightType": "bodyweight",
               "targetRIR": "max. výška",
               "tempo": "výbušne",
               "restSec": 150,
-              "restText": "2–3 min → B1",
+              "restText": "2–3 min → A1",
               "cues": "Kontrast: 30–60 s po ťažkej sérii sprav výbušný cvik na max. rýchlosť. Ťažká séria „nabudí“ nervový systém a výbušnosť stúpne. Kvalita > počet. Výskok z polodrepu bez záťaže (ruky švihom). Dopad mäkko, reset, ďalší skok. Max. výška každého.",
               "logMode": "sets_only",
               "isTest": false,
-              "supersetGroup": "B"
+              "supersetGroup": "A"
+            },
+            {
+              "id": "deadlift",
+              "label": "B",
+              "name": "Deadlift (trap bar alebo klasický)",
+              "category": "main",
+              "sets": 3,
+              "reps": 5,
+              "weightKg": 127.5,
+              "weightType": "barbell_total",
+              "targetRIR": "2–3",
+              "tempo": "2-0-X",
+              "restSec": 180,
+              "restText": "3 min",
+              "cues": "ÚCHOP: rozcvička a 1. séria dvojitý nadhmat s magnéziom. Keď sa tyč začne šmýkať → hook grip alebo mixed grip (pri mixed striedaj, ktorá ruka je v podhmate, každú sériu). Trhačky len na poslednú sériu, ak úchop nevydrží. Opasok na pracovné série OK. HORE nezakláňaj trup ani hlavu – len vystri boky, zaťať zadok, pohľad pred seba. Pred ťahom vytiahni vôľu z tyče. Klasický mŕtvy ťah. Tyč nad stredom chodidla, lopatky nad tyčou, chrbát neutrálne, „vytlač zem“ nohami. Každé opakovanie z mŕtveho bodu (reset na zemi). Bez trhačiek, kým úchop drží – grip navyše.",
+              "logMode": "weight_reps_rir",
+              "isTest": false,
+              "pctE1RM": 0.78,
+              "warmupSets": "60×8 · 60×5 · 82.5×3 · 102.5×2 · 115×1",
+              "note": "Po ťažkých drepoch o sériu menej. Ak je prvá séria ťažšia než cieľový RIR, uber 5 %."
+            },
+            {
+              "id": "dlhold",
+              "label": "G",
+              "name": "Deadlift hold – dvojitý nadhmat (grip)",
+              "category": "grip",
+              "sets": 2,
+              "reps": "10–15 s",
+              "weightKg": 127.5,
+              "weightType": "barbell_total",
+              "targetRIR": "tesne pred pustením",
+              "tempo": "izometria",
+              "restSec": 90,
+              "restText": "90 s",
+              "cues": "Po pracovných sériách: tyč s pracovnou váhou vytiahni do stoja a drž dvojitým nadhmatom, bez trhačiek, opasku a mixed gripu. Magnézium áno. Keď 15 s ide ľahko, drž 20 s. Cieľ: časom ťahať ťažké série bez mixed gripu.",
+              "logMode": "time",
+              "isTest": false
             },
             {
               "id": "pallof",
@@ -410,7 +461,7 @@
             }
           ],
           "dayIndex": 1,
-          "date": "2026-12-08"
+          "date": "2026-12-22"
         },
         {
           "weekday": "Streda",
@@ -418,6 +469,23 @@
           "type": "conditioning",
           "timeHint": "kedykoľvek",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "z2_wed",
               "label": "1",
@@ -454,7 +522,7 @@
             }
           ],
           "dayIndex": 2,
-          "date": "2026-12-09"
+          "date": "2026-12-23"
         },
         {
           "weekday": "Štvrtok",
@@ -462,6 +530,23 @@
           "type": "upper",
           "timeHint": "voľný deň",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "warmup_upper",
               "label": "0",
@@ -503,7 +588,7 @@
               "category": "main",
               "sets": 4,
               "reps": 5,
-              "weightKg": 7.5,
+              "weightKg": 20.0,
               "weightType": "added_to_bodyweight",
               "targetRIR": "2–3",
               "tempo": "2-0-X",
@@ -513,7 +598,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.78,
-              "warmupSets": "vis/opora 20 s · 3 opak. BW · 2 opak. +5 kg",
+              "warmupSets": "vis/opora 20 s · 3 opak. BW · 2 opak. +10 kg",
               "note": "Ak sa ozve rameno, skráť rozsah alebo nahraď close-grip bench pressom (rovnaké série a opakovania)."
             },
             {
@@ -523,7 +608,7 @@
               "category": "main",
               "sets": 3,
               "reps": 6,
-              "weightKg": 35.0,
+              "weightKg": 42.5,
               "weightType": "barbell_total",
               "targetRIR": "3",
               "tempo": "2-0-X",
@@ -533,7 +618,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.72,
-              "warmupSets": "20×5 · 25×3"
+              "warmupSets": "20×5 · 32.5×3"
             },
             {
               "id": "inclinedb",
@@ -662,7 +747,7 @@
             }
           ],
           "dayIndex": 3,
-          "date": "2026-12-10"
+          "date": "2026-12-24"
         },
         {
           "weekday": "Piatok",
@@ -670,6 +755,23 @@
           "type": "athletic",
           "timeHint": "dopoludnia",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "warmup_athletic",
               "label": "0",
@@ -747,7 +849,7 @@
               "category": "main",
               "sets": 4,
               "reps": 3,
-              "weightKg": 37.5,
+              "weightKg": 47.5,
               "weightType": "barbell_total",
               "targetRIR": "3+",
               "tempo": "1-0-X",
@@ -757,7 +859,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.7,
-              "warmupSets": "20×5 · 27.5×3"
+              "warmupSets": "25×5 · 35×3"
             },
             {
               "id": "pendlay",
@@ -831,7 +933,7 @@
             }
           ],
           "dayIndex": 4,
-          "date": "2026-12-11"
+          "date": "2026-12-25"
         },
         {
           "weekday": "Sobota",
@@ -839,6 +941,23 @@
           "type": "conditioning",
           "timeHint": "kedykoľvek",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "cond_sat",
               "label": "1",
@@ -875,7 +994,7 @@
             }
           ],
           "dayIndex": 5,
-          "date": "2026-12-12"
+          "date": "2026-12-26"
         },
         {
           "weekday": "Nedeľa",
@@ -883,6 +1002,23 @@
           "type": "rest",
           "timeHint": "—",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "rest",
               "label": "—",
@@ -902,16 +1038,16 @@
             }
           ],
           "dayIndex": 6,
-          "date": "2026-12-13"
+          "date": "2026-12-27"
         }
       ]
     },
     {
       "week": 2,
       "phase": "Sila 2",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-20",
-      "note": "Ťažšie štvorky. Kontrasty na max. rýchlosť. Sobota prvé intervaly.",
+      "startDate": "2026-12-28",
+      "endDate": "2027-01-03",
+      "note": "Ťažšie štvorky s novými maximami (bench ~100, mŕtvy ťah 165, dipy +50, OHP ~58). Kontrasty na max. rýchlosť.",
       "days": [
         {
           "weekday": "Pondelok",
@@ -919,6 +1055,23 @@
           "type": "upper",
           "timeHint": "Dopoludnia / po škole. Večer box – technika.",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "warmup_upper",
               "label": "0",
@@ -943,7 +1096,7 @@
               "category": "main",
               "sets": 4,
               "reps": 4,
-              "weightKg": 72.5,
+              "weightKg": 82.5,
               "weightType": "barbell_total",
               "targetRIR": "2",
               "tempo": "2-1-X",
@@ -953,7 +1106,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.82,
-              "warmupSets": "20×8 · 32.5×5 · 47.5×3 · 57.5×2 · 65×1",
+              "warmupSets": "20×8 · 37.5×5 · 52.5×3 · 65×2 · 75×1",
               "supersetGroup": "A"
             },
             {
@@ -981,7 +1134,7 @@
               "category": "main",
               "sets": 5,
               "reps": 4,
-              "weightKg": 2.5,
+              "weightKg": 5.0,
               "weightType": "added_to_bodyweight",
               "targetRIR": "2",
               "tempo": "2-0-X",
@@ -991,7 +1144,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.83,
-              "warmupSets": "vis/opora 20 s · 3 opak. BW · 2 opak. +0 kg"
+              "warmupSets": "vis/opora 20 s · 3 opak. BW · 2 opak. +2.5 kg"
             },
             {
               "id": "csrow",
@@ -1065,7 +1218,7 @@
             }
           ],
           "dayIndex": 0,
-          "date": "2026-12-14"
+          "date": "2026-12-28"
         },
         {
           "weekday": "Utorok",
@@ -1073,6 +1226,23 @@
           "type": "lower",
           "timeHint": "9:00–10:00 alebo popoludní",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "warmup_lower",
               "label": "0",
@@ -1108,62 +1278,80 @@
               "isTest": false
             },
             {
-              "id": "deadlift",
-              "label": "A",
-              "name": "Deadlift (trap bar alebo klasický)",
+              "id": "squat",
+              "label": "A1",
+              "name": "Back squat (sila)",
               "category": "main",
               "sets": 4,
               "reps": 4,
-              "weightKg": 115.0,
+              "weightKg": 95.0,
               "weightType": "barbell_total",
               "targetRIR": "2",
               "tempo": "2-0-X",
-              "restSec": 180,
-              "restText": "3 min",
-              "cues": "Trap bar (ak je) alebo klasický mŕtvy ťah. Tyč nad stredom chodidla, lopatky nad tyčou, chrbát neutrálne, „vytlač zem“ nohami. Každé opakovanie z mŕtveho bodu (reset na zemi). Bez trhačiek, kým úchop drží – grip navyše.",
+              "restSec": 30,
+              "restText": "30 s → A2",
+              "cues": "RIR = TECHNICKÁ rezerva: počítaj len opakovania, ktoré by si dal bez prehnutia/zaguľatenia chrbta. Pred každým opakovaním nádych do brucha a zaťať. Pohľad 2–3 m pred seba. Hĺbka aspoň paralela, kolená smerom špičiek, brucho zaťaté. Dole kontrolovane, hore čo najrýchlejšie. Nie do zlyhania – drž cieľový RIR.",
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.82,
-              "warmupSets": "60×8 · 60×5 · 75×3 · 92.5×2 · 102.5×1",
-              "note": "Ak používaš trap bar, prvý týždeň over váhu – trap bar býva o 5–10 % silnejší. Zapíš, ktorú tyč používaš."
-            },
-            {
-              "id": "squat",
-              "label": "B1",
-              "name": "Back squat (udržiavanie)",
-              "category": "main",
-              "sets": 3,
-              "reps": 3,
-              "weightKg": 85.0,
-              "weightType": "barbell_total",
-              "targetRIR": "3",
-              "tempo": "2-0-X",
-              "restSec": 30,
-              "restText": "30 s → B2",
-              "cues": "Nohy len udržiavame: hĺbka aspoň paralela, hore výbušne, NIKDY do zlyhania (RIR ≥ 3).",
-              "logMode": "weight_reps_rir",
-              "isTest": false,
-              "pctE1RM": 0.8,
-              "warmupSets": "42.5×5 · 65×3",
-              "supersetGroup": "B"
+              "warmupSets": "20×8 · 42.5×5 · 62.5×3 · 75×2 · 85×1",
+              "supersetGroup": "A",
+              "note": "Ťažký drep raz týždenne. Nohy rastú hlavne z objemu – tu je málo sérií a málo opakovaní, takže rastie sila."
             },
             {
               "id": "squatjump",
-              "label": "B2",
+              "label": "A2",
               "name": "Squat jump – KONTRAST",
               "category": "power",
-              "sets": 3,
+              "sets": 4,
               "reps": 3,
               "weightKg": null,
               "weightType": "bodyweight",
               "targetRIR": "max. výška",
               "tempo": "výbušne",
               "restSec": 150,
-              "restText": "2–3 min → B1",
+              "restText": "2–3 min → A1",
               "cues": "Kontrast: 30–60 s po ťažkej sérii sprav výbušný cvik na max. rýchlosť. Ťažká séria „nabudí“ nervový systém a výbušnosť stúpne. Kvalita > počet. Výskok z polodrepu bez záťaže (ruky švihom). Dopad mäkko, reset, ďalší skok. Max. výška každého.",
               "logMode": "sets_only",
               "isTest": false,
-              "supersetGroup": "B"
+              "supersetGroup": "A"
+            },
+            {
+              "id": "deadlift",
+              "label": "B",
+              "name": "Deadlift (trap bar alebo klasický)",
+              "category": "main",
+              "sets": 3,
+              "reps": 4,
+              "weightKg": 135.0,
+              "weightType": "barbell_total",
+              "targetRIR": "2",
+              "tempo": "2-0-X",
+              "restSec": 180,
+              "restText": "3 min",
+              "cues": "ÚCHOP: rozcvička a 1. séria dvojitý nadhmat s magnéziom. Keď sa tyč začne šmýkať → hook grip alebo mixed grip (pri mixed striedaj, ktorá ruka je v podhmate, každú sériu). Trhačky len na poslednú sériu, ak úchop nevydrží. Opasok na pracovné série OK. HORE nezakláňaj trup ani hlavu – len vystri boky, zaťať zadok, pohľad pred seba. Pred ťahom vytiahni vôľu z tyče. Klasický mŕtvy ťah. Tyč nad stredom chodidla, lopatky nad tyčou, chrbát neutrálne, „vytlač zem“ nohami. Každé opakovanie z mŕtveho bodu (reset na zemi). Bez trhačiek, kým úchop drží – grip navyše.",
+              "logMode": "weight_reps_rir",
+              "isTest": false,
+              "pctE1RM": 0.82,
+              "warmupSets": "60×8 · 60×5 · 87.5×3 · 107.5×2 · 122.5×1",
+              "note": "Po ťažkých drepoch o sériu menej. Ak je prvá séria ťažšia než cieľový RIR, uber 5 %."
+            },
+            {
+              "id": "dlhold",
+              "label": "G",
+              "name": "Deadlift hold – dvojitý nadhmat (grip)",
+              "category": "grip",
+              "sets": 2,
+              "reps": "10–15 s",
+              "weightKg": 135.0,
+              "weightType": "barbell_total",
+              "targetRIR": "tesne pred pustením",
+              "tempo": "izometria",
+              "restSec": 90,
+              "restText": "90 s",
+              "cues": "Po pracovných sériách: tyč s pracovnou váhou vytiahni do stoja a drž dvojitým nadhmatom, bez trhačiek, opasku a mixed gripu. Magnézium áno. Keď 15 s ide ľahko, drž 20 s. Cieľ: časom ťahať ťažké série bez mixed gripu.",
+              "logMode": "time",
+              "isTest": false
             },
             {
               "id": "pallof",
@@ -1256,7 +1444,7 @@
             }
           ],
           "dayIndex": 1,
-          "date": "2026-12-15"
+          "date": "2026-12-29"
         },
         {
           "weekday": "Streda",
@@ -1264,6 +1452,23 @@
           "type": "conditioning",
           "timeHint": "kedykoľvek",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "z2_wed",
               "label": "1",
@@ -1300,7 +1505,7 @@
             }
           ],
           "dayIndex": 2,
-          "date": "2026-12-16"
+          "date": "2026-12-30"
         },
         {
           "weekday": "Štvrtok",
@@ -1308,6 +1513,23 @@
           "type": "upper",
           "timeHint": "voľný deň",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "warmup_upper",
               "label": "0",
@@ -1349,7 +1571,7 @@
               "category": "main",
               "sets": 4,
               "reps": 4,
-              "weightKg": 12.5,
+              "weightKg": 25.0,
               "weightType": "added_to_bodyweight",
               "targetRIR": "2",
               "tempo": "2-0-X",
@@ -1359,7 +1581,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.82,
-              "warmupSets": "vis/opora 20 s · 3 opak. BW · 2 opak. +5 kg",
+              "warmupSets": "vis/opora 20 s · 3 opak. BW · 2 opak. +12.5 kg",
               "note": "Ak sa ozve rameno, skráť rozsah alebo nahraď close-grip bench pressom (rovnaké série a opakovania)."
             },
             {
@@ -1369,7 +1591,7 @@
               "category": "main",
               "sets": 3,
               "reps": 5,
-              "weightKg": 37.5,
+              "weightKg": 45.0,
               "weightType": "barbell_total",
               "targetRIR": "2–3",
               "tempo": "2-0-X",
@@ -1379,7 +1601,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.76,
-              "warmupSets": "20×5 · 27.5×3"
+              "warmupSets": "22.5×5 · 35×3"
             },
             {
               "id": "inclinedb",
@@ -1508,7 +1730,7 @@
             }
           ],
           "dayIndex": 3,
-          "date": "2026-12-17"
+          "date": "2026-12-31"
         },
         {
           "weekday": "Piatok",
@@ -1516,6 +1738,23 @@
           "type": "athletic",
           "timeHint": "dopoludnia",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "warmup_athletic",
               "label": "0",
@@ -1593,7 +1832,7 @@
               "category": "main",
               "sets": 4,
               "reps": 3,
-              "weightKg": 40.0,
+              "weightKg": 47.5,
               "weightType": "barbell_total",
               "targetRIR": "3+",
               "tempo": "1-0-X",
@@ -1603,7 +1842,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.725,
-              "warmupSets": "20×5 · 30×3"
+              "warmupSets": "25×5 · 35×3"
             },
             {
               "id": "pendlay",
@@ -1677,7 +1916,7 @@
             }
           ],
           "dayIndex": 4,
-          "date": "2026-12-18"
+          "date": "2027-01-01"
         },
         {
           "weekday": "Sobota",
@@ -1685,6 +1924,23 @@
           "type": "conditioning",
           "timeHint": "kedykoľvek",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "cond_sat",
               "label": "1",
@@ -1721,7 +1977,7 @@
             }
           ],
           "dayIndex": 5,
-          "date": "2026-12-19"
+          "date": "2027-01-02"
         },
         {
           "weekday": "Nedeľa",
@@ -1729,6 +1985,23 @@
           "type": "rest",
           "timeHint": "—",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "rest",
               "label": "—",
@@ -1748,590 +2021,16 @@
             }
           ],
           "dayIndex": 6,
-          "date": "2026-12-20"
+          "date": "2027-01-03"
         }
       ]
     },
     {
       "week": 3,
-      "phase": "Vianoce – udržiavanie",
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-27",
-      "note": "Stačia 2 tréningy (Full body A + B), tretí len ak sa dá. Dni si posuň podľa programu. Nič nedobiehaj.",
-      "days": [
-        {
-          "weekday": "Pondelok",
-          "title": "Full body A",
-          "type": "upper",
-          "timeHint": "kedykoľvek v týždni",
-          "exercises": [
-            {
-              "id": "warmup_upper",
-              "label": "0",
-              "name": "Rozcvička – horná časť",
-              "category": "warmup",
-              "sets": 1,
-              "reps": "8 min",
-              "weightKg": null,
-              "weightType": "none",
-              "targetRIR": null,
-              "tempo": null,
-              "restSec": 0,
-              "restText": "—",
-              "cues": "Švihadlo/veslo 3 min, band pull-apart 2×15, dislokácie 2×10, vonkajšia rotácia 15/strana, open book 8/strana, scapular push-up 10, scapular pull-up 8, kľuky 10.",
-              "logMode": "check",
-              "isTest": false
-            },
-            {
-              "id": "bench",
-              "label": "A1",
-              "name": "Bench press",
-              "category": "main",
-              "sets": 3,
-              "reps": 3,
-              "weightKg": 70.0,
-              "weightType": "barbell_total",
-              "targetRIR": "3",
-              "tempo": "2-1-X",
-              "restSec": 90,
-              "restText": "90 s → A2",
-              "cues": "Lopatky stiahnuté a dole, chodidlá pevne, mierny oblúk. Tyč na spodok hrudníka, lakte 45–60°. Na hrudníku 1 s pauza bez odrazu, hore výbušne.",
-              "logMode": "weight_reps_rir",
-              "isTest": false,
-              "pctE1RM": 0.8,
-              "warmupSets": "35×5 · 52.5×3"
-            },
-            {
-              "id": "pullup",
-              "label": "A2",
-              "name": "Weighted pull-up",
-              "category": "main",
-              "sets": 3,
-              "reps": 3,
-              "weightKg": 0.0,
-              "weightType": "added_to_bodyweight",
-              "targetRIR": "3",
-              "tempo": "2-0-X",
-              "restSec": 90,
-              "restText": "90 s → A1",
-              "cues": "Nadhmat na šírku ramien. Dole úplne vystreté ruky, hore brada nad hrazdu. Bez kipu. Ak nedáš cieľové opakovania, zvyšok série dokonči s gumou. Keď dáš všetky série s RIR ≥ 2 → pridaj 2,5 kg.",
-              "logMode": "weight_reps_rir",
-              "isTest": false,
-              "pctE1RM": 0.8
-            },
-            {
-              "id": "squat",
-              "label": "B",
-              "name": "Back squat",
-              "category": "main",
-              "sets": 2,
-              "reps": 3,
-              "weightKg": 85.0,
-              "weightType": "barbell_total",
-              "targetRIR": "3–4",
-              "tempo": "2-0-X",
-              "restSec": 150,
-              "restText": "2–3 min",
-              "cues": "Nohy len udržiavame: hĺbka aspoň paralela, hore výbušne, NIKDY do zlyhania (RIR ≥ 3).",
-              "logMode": "weight_reps_rir",
-              "isTest": false,
-              "pctE1RM": 0.78,
-              "warmupSets": "42.5×5 · 65×3"
-            },
-            {
-              "id": "farmer",
-              "label": "C",
-              "name": "Farmer's walk",
-              "category": "grip",
-              "sets": 2,
-              "reps": "40 m",
-              "weightKg": 30,
-              "weightType": "per_dumbbell",
-              "targetRIR": "úchop drží",
-              "tempo": "rýchle kroky",
-              "restSec": 90,
-              "restText": "90 s",
-              "cues": "Vzpriamene, ramená dole, krátke rýchle kroky. Záťaž = 1 jednoručka. Progresia vzdialenosťou, potom ťažšia jednoručka.",
-              "logMode": "weight_distance",
-              "isTest": false
-            },
-            {
-              "id": "cooldown",
-              "label": "Z",
-              "name": "Cool-down",
-              "category": "cooldown",
-              "sets": 1,
-              "reps": "5 min",
-              "weightKg": null,
-              "weightType": "none",
-              "targetRIR": null,
-              "tempo": null,
-              "restSec": 0,
-              "restText": "—",
-              "cues": "Couch stretch 45 s/strana, pec stretch v dverách 45 s/strana, lat stretch 45 s, detská pozícia + pomalé dýchanie 1 min.",
-              "logMode": "check",
-              "isTest": false
-            }
-          ],
-          "dayIndex": 0,
-          "date": "2026-12-21"
-        },
-        {
-          "weekday": "Streda",
-          "title": "Full body B",
-          "type": "lower",
-          "timeHint": "kedykoľvek, aspoň 1 deň po A",
-          "exercises": [
-            {
-              "id": "warmup_lower",
-              "label": "0",
-              "name": "Rozcvička – dolná časť",
-              "category": "warmup",
-              "sets": 1,
-              "reps": "8 min",
-              "weightKg": null,
-              "weightType": "none",
-              "targetRIR": null,
-              "tempo": null,
-              "restSec": 0,
-              "restText": "—",
-              "cues": "Švihadlo/veslo 3 min, švihy nohami 10/smer, 90/90 ×8, world's greatest stretch 4/strana, glute bridge 10, drep BW 10, pogo skoky 2×10.",
-              "logMode": "check",
-              "isTest": false
-            },
-            {
-              "id": "boxjump",
-              "label": "1",
-              "name": "Box jump",
-              "category": "power",
-              "sets": 3,
-              "reps": 3,
-              "weightKg": null,
-              "weightType": "box_76_90cm",
-              "targetRIR": "max. výška",
-              "tempo": "výbušne",
-              "restSec": 90,
-              "restText": "90 s",
-              "cues": "Výbušný švih rukami, dopad mäkko do polovičného drepu, dole zostúp (nezoskakuj). Výšku zvyšuj, len keď dopadáš ľahko a vysoko.",
-              "logMode": "box_height",
-              "isTest": false
-            },
-            {
-              "id": "deadlift",
-              "label": "A",
-              "name": "Deadlift (trap bar alebo klasický)",
-              "category": "main",
-              "sets": 3,
-              "reps": 3,
-              "weightKg": 112.5,
-              "weightType": "barbell_total",
-              "targetRIR": "3",
-              "tempo": "2-0-X",
-              "restSec": 180,
-              "restText": "3 min",
-              "cues": "Trap bar (ak je) alebo klasický mŕtvy ťah. Tyč nad stredom chodidla, lopatky nad tyčou, chrbát neutrálne, „vytlač zem“ nohami. Každé opakovanie z mŕtveho bodu (reset na zemi). Bez trhačiek, kým úchop drží – grip navyše.",
-              "logMode": "weight_reps_rir",
-              "isTest": false,
-              "pctE1RM": 0.8,
-              "warmupSets": "60×8 · 60×5 · 72.5×3 · 90×2 · 100×1"
-            },
-            {
-              "id": "ohp",
-              "label": "B1",
-              "name": "Standing overhead press",
-              "category": "main",
-              "sets": 3,
-              "reps": 5,
-              "weightKg": 35.0,
-              "weightType": "barbell_total",
-              "targetRIR": "3",
-              "tempo": "2-0-X",
-              "restSec": 75,
-              "restText": "75 s → B2",
-              "cues": "V stoji, zadok a brucho zaťaté, bez záklonu. Tyč ide tesne okolo tváre, hore hlava „prestrčí“ pod tyč a zamkni lakte.",
-              "logMode": "weight_reps_rir",
-              "isTest": false,
-              "pctE1RM": 0.75,
-              "supersetGroup": "B"
-            },
-            {
-              "id": "csrow",
-              "label": "B2",
-              "name": "Chest-supported row (jednoručky)",
-              "category": "accessory",
-              "sets": 3,
-              "reps": "8",
-              "weightKg": 22.5,
-              "weightType": "per_dumbbell",
-              "targetRIR": "2–3",
-              "tempo": "2-1-1",
-              "restSec": 75,
-              "restText": "75 s → B1",
-              "cues": "Hrudník opretý o šikmú lavičku (30–45°). Ťahaj lakte k bokom, hore 1 s stlač lopatky. Bez dvíhania hrudníka z lavičky.",
-              "logMode": "weight_reps_rir",
-              "isTest": false,
-              "supersetGroup": "B"
-            },
-            {
-              "id": "dip",
-              "label": "C",
-              "name": "Dip (vlastná váha alebo +5 kg)",
-              "category": "accessory",
-              "sets": 2,
-              "reps": "8–10",
-              "weightKg": 0,
-              "weightType": "added_to_bodyweight",
-              "targetRIR": "3",
-              "tempo": "2-0-X",
-              "restSec": 90,
-              "restText": "90 s",
-              "cues": "Mierny predklon, lakte idú dozadu. Dole po ~90° v lakti, ramená nie hlbšie. Hore zamkni lakte. Pri bolesti v prednej časti ramena skráť rozsah a zníž záťaž.",
-              "logMode": "weight_reps_rir",
-              "isTest": false
-            },
-            {
-              "id": "cooldown",
-              "label": "Z",
-              "name": "Cool-down",
-              "category": "cooldown",
-              "sets": 1,
-              "reps": "5 min",
-              "weightKg": null,
-              "weightType": "none",
-              "targetRIR": null,
-              "tempo": null,
-              "restSec": 0,
-              "restText": "—",
-              "cues": "Couch stretch 45 s/strana, pec stretch v dverách 45 s/strana, lat stretch 45 s, detská pozícia + pomalé dýchanie 1 min.",
-              "logMode": "check",
-              "isTest": false
-            }
-          ],
-          "dayIndex": 2,
-          "date": "2026-12-23"
-        },
-        {
-          "weekday": "Piatok",
-          "title": "Kondícia / domáci okruh (voliteľné)",
-          "type": "conditioning",
-          "timeHint": "kedykoľvek",
-          "exercises": [
-            {
-              "id": "home",
-              "label": "1",
-              "name": "Domáci / hotelový okruh (ak nie si pri fitku)",
-              "category": "conditioning",
-              "sets": 4,
-              "reps": "kolá",
-              "weightKg": null,
-              "weightType": "none",
-              "targetRIR": "RIR 2",
-              "tempo": null,
-              "restSec": 60,
-              "restText": "60 s medzi kolami",
-              "cues": "Kolo: 10 kľukov s pauzou dole · 8 zhybov (alebo príťah na stole/dverách) · 15 výskokov z drepu · 30 s plank · 2 min shadowbox. Medzi kolami 60 s. Alternatíva: 30–40 min zóna 2 (beh, svižná chôdza).",
-              "logMode": "check",
-              "isTest": false
-            }
-          ],
-          "dayIndex": 4,
-          "date": "2026-12-25"
-        }
-      ]
-    },
-    {
-      "week": 4,
-      "phase": "Vianoce – udržiavanie",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-03",
-      "note": "Rovnako ako minulý týždeň. Cieľ: neprísť o silu, nie ju zvyšovať. Jedz dosť bielkovín.",
-      "days": [
-        {
-          "weekday": "Pondelok",
-          "title": "Full body A",
-          "type": "upper",
-          "timeHint": "kedykoľvek v týždni",
-          "exercises": [
-            {
-              "id": "warmup_upper",
-              "label": "0",
-              "name": "Rozcvička – horná časť",
-              "category": "warmup",
-              "sets": 1,
-              "reps": "8 min",
-              "weightKg": null,
-              "weightType": "none",
-              "targetRIR": null,
-              "tempo": null,
-              "restSec": 0,
-              "restText": "—",
-              "cues": "Švihadlo/veslo 3 min, band pull-apart 2×15, dislokácie 2×10, vonkajšia rotácia 15/strana, open book 8/strana, scapular push-up 10, scapular pull-up 8, kľuky 10.",
-              "logMode": "check",
-              "isTest": false
-            },
-            {
-              "id": "bench",
-              "label": "A1",
-              "name": "Bench press",
-              "category": "main",
-              "sets": 3,
-              "reps": 3,
-              "weightKg": 70.0,
-              "weightType": "barbell_total",
-              "targetRIR": "3",
-              "tempo": "2-1-X",
-              "restSec": 90,
-              "restText": "90 s → A2",
-              "cues": "Lopatky stiahnuté a dole, chodidlá pevne, mierny oblúk. Tyč na spodok hrudníka, lakte 45–60°. Na hrudníku 1 s pauza bez odrazu, hore výbušne.",
-              "logMode": "weight_reps_rir",
-              "isTest": false,
-              "pctE1RM": 0.8,
-              "warmupSets": "35×5 · 52.5×3"
-            },
-            {
-              "id": "pullup",
-              "label": "A2",
-              "name": "Weighted pull-up",
-              "category": "main",
-              "sets": 3,
-              "reps": 3,
-              "weightKg": 0.0,
-              "weightType": "added_to_bodyweight",
-              "targetRIR": "3",
-              "tempo": "2-0-X",
-              "restSec": 90,
-              "restText": "90 s → A1",
-              "cues": "Nadhmat na šírku ramien. Dole úplne vystreté ruky, hore brada nad hrazdu. Bez kipu. Ak nedáš cieľové opakovania, zvyšok série dokonči s gumou. Keď dáš všetky série s RIR ≥ 2 → pridaj 2,5 kg.",
-              "logMode": "weight_reps_rir",
-              "isTest": false,
-              "pctE1RM": 0.8
-            },
-            {
-              "id": "squat",
-              "label": "B",
-              "name": "Back squat",
-              "category": "main",
-              "sets": 2,
-              "reps": 3,
-              "weightKg": 85.0,
-              "weightType": "barbell_total",
-              "targetRIR": "3–4",
-              "tempo": "2-0-X",
-              "restSec": 150,
-              "restText": "2–3 min",
-              "cues": "Nohy len udržiavame: hĺbka aspoň paralela, hore výbušne, NIKDY do zlyhania (RIR ≥ 3).",
-              "logMode": "weight_reps_rir",
-              "isTest": false,
-              "pctE1RM": 0.78,
-              "warmupSets": "42.5×5 · 65×3"
-            },
-            {
-              "id": "farmer",
-              "label": "C",
-              "name": "Farmer's walk",
-              "category": "grip",
-              "sets": 2,
-              "reps": "40 m",
-              "weightKg": 30,
-              "weightType": "per_dumbbell",
-              "targetRIR": "úchop drží",
-              "tempo": "rýchle kroky",
-              "restSec": 90,
-              "restText": "90 s",
-              "cues": "Vzpriamene, ramená dole, krátke rýchle kroky. Záťaž = 1 jednoručka. Progresia vzdialenosťou, potom ťažšia jednoručka.",
-              "logMode": "weight_distance",
-              "isTest": false
-            },
-            {
-              "id": "cooldown",
-              "label": "Z",
-              "name": "Cool-down",
-              "category": "cooldown",
-              "sets": 1,
-              "reps": "5 min",
-              "weightKg": null,
-              "weightType": "none",
-              "targetRIR": null,
-              "tempo": null,
-              "restSec": 0,
-              "restText": "—",
-              "cues": "Couch stretch 45 s/strana, pec stretch v dverách 45 s/strana, lat stretch 45 s, detská pozícia + pomalé dýchanie 1 min.",
-              "logMode": "check",
-              "isTest": false
-            }
-          ],
-          "dayIndex": 0,
-          "date": "2026-12-28"
-        },
-        {
-          "weekday": "Streda",
-          "title": "Full body B",
-          "type": "lower",
-          "timeHint": "kedykoľvek, aspoň 1 deň po A",
-          "exercises": [
-            {
-              "id": "warmup_lower",
-              "label": "0",
-              "name": "Rozcvička – dolná časť",
-              "category": "warmup",
-              "sets": 1,
-              "reps": "8 min",
-              "weightKg": null,
-              "weightType": "none",
-              "targetRIR": null,
-              "tempo": null,
-              "restSec": 0,
-              "restText": "—",
-              "cues": "Švihadlo/veslo 3 min, švihy nohami 10/smer, 90/90 ×8, world's greatest stretch 4/strana, glute bridge 10, drep BW 10, pogo skoky 2×10.",
-              "logMode": "check",
-              "isTest": false
-            },
-            {
-              "id": "boxjump",
-              "label": "1",
-              "name": "Box jump",
-              "category": "power",
-              "sets": 3,
-              "reps": 3,
-              "weightKg": null,
-              "weightType": "box_76_90cm",
-              "targetRIR": "max. výška",
-              "tempo": "výbušne",
-              "restSec": 90,
-              "restText": "90 s",
-              "cues": "Výbušný švih rukami, dopad mäkko do polovičného drepu, dole zostúp (nezoskakuj). Výšku zvyšuj, len keď dopadáš ľahko a vysoko.",
-              "logMode": "box_height",
-              "isTest": false
-            },
-            {
-              "id": "deadlift",
-              "label": "A",
-              "name": "Deadlift (trap bar alebo klasický)",
-              "category": "main",
-              "sets": 3,
-              "reps": 3,
-              "weightKg": 112.5,
-              "weightType": "barbell_total",
-              "targetRIR": "3",
-              "tempo": "2-0-X",
-              "restSec": 180,
-              "restText": "3 min",
-              "cues": "Trap bar (ak je) alebo klasický mŕtvy ťah. Tyč nad stredom chodidla, lopatky nad tyčou, chrbát neutrálne, „vytlač zem“ nohami. Každé opakovanie z mŕtveho bodu (reset na zemi). Bez trhačiek, kým úchop drží – grip navyše.",
-              "logMode": "weight_reps_rir",
-              "isTest": false,
-              "pctE1RM": 0.8,
-              "warmupSets": "60×8 · 60×5 · 72.5×3 · 90×2 · 100×1"
-            },
-            {
-              "id": "ohp",
-              "label": "B1",
-              "name": "Standing overhead press",
-              "category": "main",
-              "sets": 3,
-              "reps": 5,
-              "weightKg": 35.0,
-              "weightType": "barbell_total",
-              "targetRIR": "3",
-              "tempo": "2-0-X",
-              "restSec": 75,
-              "restText": "75 s → B2",
-              "cues": "V stoji, zadok a brucho zaťaté, bez záklonu. Tyč ide tesne okolo tváre, hore hlava „prestrčí“ pod tyč a zamkni lakte.",
-              "logMode": "weight_reps_rir",
-              "isTest": false,
-              "pctE1RM": 0.75,
-              "supersetGroup": "B"
-            },
-            {
-              "id": "csrow",
-              "label": "B2",
-              "name": "Chest-supported row (jednoručky)",
-              "category": "accessory",
-              "sets": 3,
-              "reps": "8",
-              "weightKg": 22.5,
-              "weightType": "per_dumbbell",
-              "targetRIR": "2–3",
-              "tempo": "2-1-1",
-              "restSec": 75,
-              "restText": "75 s → B1",
-              "cues": "Hrudník opretý o šikmú lavičku (30–45°). Ťahaj lakte k bokom, hore 1 s stlač lopatky. Bez dvíhania hrudníka z lavičky.",
-              "logMode": "weight_reps_rir",
-              "isTest": false,
-              "supersetGroup": "B"
-            },
-            {
-              "id": "dip",
-              "label": "C",
-              "name": "Dip (vlastná váha alebo +5 kg)",
-              "category": "accessory",
-              "sets": 2,
-              "reps": "8–10",
-              "weightKg": 0,
-              "weightType": "added_to_bodyweight",
-              "targetRIR": "3",
-              "tempo": "2-0-X",
-              "restSec": 90,
-              "restText": "90 s",
-              "cues": "Mierny predklon, lakte idú dozadu. Dole po ~90° v lakti, ramená nie hlbšie. Hore zamkni lakte. Pri bolesti v prednej časti ramena skráť rozsah a zníž záťaž.",
-              "logMode": "weight_reps_rir",
-              "isTest": false
-            },
-            {
-              "id": "cooldown",
-              "label": "Z",
-              "name": "Cool-down",
-              "category": "cooldown",
-              "sets": 1,
-              "reps": "5 min",
-              "weightKg": null,
-              "weightType": "none",
-              "targetRIR": null,
-              "tempo": null,
-              "restSec": 0,
-              "restText": "—",
-              "cues": "Couch stretch 45 s/strana, pec stretch v dverách 45 s/strana, lat stretch 45 s, detská pozícia + pomalé dýchanie 1 min.",
-              "logMode": "check",
-              "isTest": false
-            }
-          ],
-          "dayIndex": 2,
-          "date": "2026-12-30"
-        },
-        {
-          "weekday": "Piatok",
-          "title": "Kondícia / domáci okruh (voliteľné)",
-          "type": "conditioning",
-          "timeHint": "kedykoľvek",
-          "exercises": [
-            {
-              "id": "home",
-              "label": "1",
-              "name": "Domáci / hotelový okruh (ak nie si pri fitku)",
-              "category": "conditioning",
-              "sets": 4,
-              "reps": "kolá",
-              "weightKg": null,
-              "weightType": "none",
-              "targetRIR": "RIR 2",
-              "tempo": null,
-              "restSec": 60,
-              "restText": "60 s medzi kolami",
-              "cues": "Kolo: 10 kľukov s pauzou dole · 8 zhybov (alebo príťah na stole/dverách) · 15 výskokov z drepu · 30 s plank · 2 min shadowbox. Medzi kolami 60 s. Alternatíva: 30–40 min zóna 2 (beh, svižná chôdza).",
-              "logMode": "check",
-              "isTest": false
-            }
-          ],
-          "dayIndex": 4,
-          "date": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "week": 5,
-      "phase": "Sila 3 – návrat",
+      "phase": "Sila 3",
       "startDate": "2027-01-04",
       "endDate": "2027-01-10",
-      "note": "Návrat po sviatkoch. Váhy o stupeň nižšie ako v 2. týždni, rezerva 2–3.",
+      "note": "Štvorky, rezerva 2–3. Over, či váhy sedia – pravidlo ±5 % podľa RIR.",
       "days": [
         {
           "weekday": "Pondelok",
@@ -2339,6 +2038,23 @@
           "type": "upper",
           "timeHint": "Dopoludnia / po škole. Večer box – technika.",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "warmup_upper",
               "label": "0",
@@ -2363,7 +2079,7 @@
               "category": "main",
               "sets": 4,
               "reps": 4,
-              "weightKg": 70.0,
+              "weightKg": 80.0,
               "weightType": "barbell_total",
               "targetRIR": "2–3",
               "tempo": "2-1-X",
@@ -2373,7 +2089,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.8,
-              "warmupSets": "20×8 · 32.5×5 · 45×3 · 55×2 · 62.5×1",
+              "warmupSets": "20×8 · 35×5 · 52.5×3 · 65×2 · 72.5×1",
               "supersetGroup": "A"
             },
             {
@@ -2401,7 +2117,7 @@
               "category": "main",
               "sets": 4,
               "reps": 4,
-              "weightKg": 0.0,
+              "weightKg": 2.5,
               "weightType": "added_to_bodyweight",
               "targetRIR": "2–3",
               "tempo": "2-0-X",
@@ -2411,7 +2127,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.82,
-              "warmupSets": "vis/opora 20 s · 3 opak. BW"
+              "warmupSets": "vis/opora 20 s · 3 opak. BW · 2 opak. +0 kg"
             },
             {
               "id": "csrow",
@@ -2494,6 +2210,23 @@
           "timeHint": "9:00–10:00 alebo popoludní",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "warmup_lower",
               "label": "0",
               "name": "Rozcvička – dolná časť",
@@ -2528,62 +2261,80 @@
               "isTest": false
             },
             {
-              "id": "deadlift",
-              "label": "A",
-              "name": "Deadlift (trap bar alebo klasický)",
+              "id": "squat",
+              "label": "A1",
+              "name": "Back squat (sila)",
               "category": "main",
               "sets": 4,
               "reps": 4,
-              "weightKg": 112.5,
+              "weightKg": 92.5,
               "weightType": "barbell_total",
               "targetRIR": "2–3",
               "tempo": "2-0-X",
-              "restSec": 180,
-              "restText": "3 min",
-              "cues": "Trap bar (ak je) alebo klasický mŕtvy ťah. Tyč nad stredom chodidla, lopatky nad tyčou, chrbát neutrálne, „vytlač zem“ nohami. Každé opakovanie z mŕtveho bodu (reset na zemi). Bez trhačiek, kým úchop drží – grip navyše.",
-              "logMode": "weight_reps_rir",
-              "isTest": false,
-              "pctE1RM": 0.8,
-              "warmupSets": "60×8 · 60×5 · 72.5×3 · 90×2 · 100×1",
-              "note": "Ak používaš trap bar, prvý týždeň over váhu – trap bar býva o 5–10 % silnejší. Zapíš, ktorú tyč používaš."
-            },
-            {
-              "id": "squat",
-              "label": "B1",
-              "name": "Back squat (udržiavanie)",
-              "category": "main",
-              "sets": 2,
-              "reps": 3,
-              "weightKg": 85.0,
-              "weightType": "barbell_total",
-              "targetRIR": "3",
-              "tempo": "2-0-X",
               "restSec": 30,
-              "restText": "30 s → B2",
-              "cues": "Nohy len udržiavame: hĺbka aspoň paralela, hore výbušne, NIKDY do zlyhania (RIR ≥ 3).",
+              "restText": "30 s → A2",
+              "cues": "RIR = TECHNICKÁ rezerva: počítaj len opakovania, ktoré by si dal bez prehnutia/zaguľatenia chrbta. Pred každým opakovaním nádych do brucha a zaťať. Pohľad 2–3 m pred seba. Hĺbka aspoň paralela, kolená smerom špičiek, brucho zaťaté. Dole kontrolovane, hore čo najrýchlejšie. Nie do zlyhania – drž cieľový RIR.",
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.8,
-              "warmupSets": "42.5×5 · 65×3",
-              "supersetGroup": "B"
+              "warmupSets": "20×8 · 42.5×5 · 60×3 · 75×2 · 82.5×1",
+              "supersetGroup": "A",
+              "note": "Ťažký drep raz týždenne. Nohy rastú hlavne z objemu – tu je málo sérií a málo opakovaní, takže rastie sila."
             },
             {
               "id": "squatjump",
-              "label": "B2",
+              "label": "A2",
               "name": "Squat jump – KONTRAST",
               "category": "power",
-              "sets": 2,
+              "sets": 4,
               "reps": 3,
               "weightKg": null,
               "weightType": "bodyweight",
               "targetRIR": "max. výška",
               "tempo": "výbušne",
               "restSec": 150,
-              "restText": "2–3 min → B1",
+              "restText": "2–3 min → A1",
               "cues": "Kontrast: 30–60 s po ťažkej sérii sprav výbušný cvik na max. rýchlosť. Ťažká séria „nabudí“ nervový systém a výbušnosť stúpne. Kvalita > počet. Výskok z polodrepu bez záťaže (ruky švihom). Dopad mäkko, reset, ďalší skok. Max. výška každého.",
               "logMode": "sets_only",
               "isTest": false,
-              "supersetGroup": "B"
+              "supersetGroup": "A"
+            },
+            {
+              "id": "deadlift",
+              "label": "B",
+              "name": "Deadlift (trap bar alebo klasický)",
+              "category": "main",
+              "sets": 3,
+              "reps": 4,
+              "weightKg": 132.5,
+              "weightType": "barbell_total",
+              "targetRIR": "2–3",
+              "tempo": "2-0-X",
+              "restSec": 180,
+              "restText": "3 min",
+              "cues": "ÚCHOP: rozcvička a 1. séria dvojitý nadhmat s magnéziom. Keď sa tyč začne šmýkať → hook grip alebo mixed grip (pri mixed striedaj, ktorá ruka je v podhmate, každú sériu). Trhačky len na poslednú sériu, ak úchop nevydrží. Opasok na pracovné série OK. HORE nezakláňaj trup ani hlavu – len vystri boky, zaťať zadok, pohľad pred seba. Pred ťahom vytiahni vôľu z tyče. Klasický mŕtvy ťah. Tyč nad stredom chodidla, lopatky nad tyčou, chrbát neutrálne, „vytlač zem“ nohami. Každé opakovanie z mŕtveho bodu (reset na zemi). Bez trhačiek, kým úchop drží – grip navyše.",
+              "logMode": "weight_reps_rir",
+              "isTest": false,
+              "pctE1RM": 0.8,
+              "warmupSets": "60×8 · 60×5 · 85×3 · 105×2 · 120×1",
+              "note": "Po ťažkých drepoch o sériu menej. Ak je prvá séria ťažšia než cieľový RIR, uber 5 %."
+            },
+            {
+              "id": "dlhold",
+              "label": "G",
+              "name": "Deadlift hold – dvojitý nadhmat (grip)",
+              "category": "grip",
+              "sets": 2,
+              "reps": "10–15 s",
+              "weightKg": 132.5,
+              "weightType": "barbell_total",
+              "targetRIR": "tesne pred pustením",
+              "tempo": "izometria",
+              "restSec": 90,
+              "restText": "90 s",
+              "cues": "Po pracovných sériách: tyč s pracovnou váhou vytiahni do stoja a drž dvojitým nadhmatom, bez trhačiek, opasku a mixed gripu. Magnézium áno. Keď 15 s ide ľahko, drž 20 s. Cieľ: časom ťahať ťažké série bez mixed gripu.",
+              "logMode": "time",
+              "isTest": false
             },
             {
               "id": "pallof",
@@ -2685,6 +2436,23 @@
           "timeHint": "kedykoľvek",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "z2_wed",
               "label": "1",
               "name": "Zóna 2 (švihadlo + shadowbox / chôdza do kopca / veslo)",
@@ -2729,6 +2497,23 @@
           "timeHint": "voľný deň",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "warmup_upper",
               "label": "0",
               "name": "Rozcvička – horná časť",
@@ -2769,7 +2554,7 @@
               "category": "main",
               "sets": 4,
               "reps": 4,
-              "weightKg": 10.0,
+              "weightKg": 22.5,
               "weightType": "added_to_bodyweight",
               "targetRIR": "2–3",
               "tempo": "2-0-X",
@@ -2779,7 +2564,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.8,
-              "warmupSets": "vis/opora 20 s · 3 opak. BW · 2 opak. +5 kg",
+              "warmupSets": "vis/opora 20 s · 3 opak. BW · 2 opak. +10 kg",
               "note": "Ak sa ozve rameno, skráť rozsah alebo nahraď close-grip bench pressom (rovnaké série a opakovania)."
             },
             {
@@ -2789,7 +2574,7 @@
               "category": "main",
               "sets": 3,
               "reps": 5,
-              "weightKg": 35.0,
+              "weightKg": 42.5,
               "weightType": "barbell_total",
               "targetRIR": "2–3",
               "tempo": "2-0-X",
@@ -2799,7 +2584,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.75,
-              "warmupSets": "20×5 · 25×3"
+              "warmupSets": "20×5 · 32.5×3"
             },
             {
               "id": "inclinedb",
@@ -2937,6 +2722,23 @@
           "timeHint": "dopoludnia",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "warmup_athletic",
               "label": "0",
               "name": "Rozcvička – Athletic",
@@ -3013,7 +2815,7 @@
               "category": "main",
               "sets": 4,
               "reps": 3,
-              "weightKg": 37.5,
+              "weightKg": 47.5,
               "weightType": "barbell_total",
               "targetRIR": "3+",
               "tempo": "1-0-X",
@@ -3023,7 +2825,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.7,
-              "warmupSets": "20×5 · 27.5×3"
+              "warmupSets": "25×5 · 35×3"
             },
             {
               "id": "pendlay",
@@ -3106,6 +2908,23 @@
           "timeHint": "kedykoľvek",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "cond_sat",
               "label": "1",
               "name": "Kondícia (veslo / švihadlo / shadowbox / vrece)",
@@ -3150,6 +2969,23 @@
           "timeHint": "—",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "rest",
               "label": "—",
               "name": "Voľno – prechádzka 8–10 tis. krokov",
@@ -3173,7 +3009,7 @@
       ]
     },
     {
-      "week": 6,
+      "week": 4,
       "phase": "Sila 4",
       "startDate": "2027-01-11",
       "endDate": "2027-01-17",
@@ -3185,6 +3021,23 @@
           "type": "upper",
           "timeHint": "Dopoludnia / po škole. Večer box – technika.",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "warmup_upper",
               "label": "0",
@@ -3209,7 +3062,7 @@
               "category": "main",
               "sets": 5,
               "reps": 3,
-              "weightKg": 75.0,
+              "weightKg": 85.0,
               "weightType": "barbell_total",
               "targetRIR": "2",
               "tempo": "2-1-X",
@@ -3219,7 +3072,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.85,
-              "warmupSets": "20×8 · 35×5 · 50×3 · 60×2 · 67.5×1",
+              "warmupSets": "20×8 · 37.5×5 · 55×3 · 67.5×2 · 77.5×1",
               "supersetGroup": "A"
             },
             {
@@ -3247,7 +3100,7 @@
               "category": "main",
               "sets": 5,
               "reps": 3,
-              "weightKg": 5.0,
+              "weightKg": 7.5,
               "weightType": "added_to_bodyweight",
               "targetRIR": "2",
               "tempo": "2-0-X",
@@ -3257,7 +3110,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.86,
-              "warmupSets": "vis/opora 20 s · 3 opak. BW · 2 opak. +2.5 kg"
+              "warmupSets": "vis/opora 20 s · 3 opak. BW · 2 opak. +5 kg"
             },
             {
               "id": "csrow",
@@ -3340,6 +3193,23 @@
           "timeHint": "9:00–10:00 alebo popoludní",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "warmup_lower",
               "label": "0",
               "name": "Rozcvička – dolná časť",
@@ -3374,62 +3244,80 @@
               "isTest": false
             },
             {
-              "id": "deadlift",
-              "label": "A",
-              "name": "Deadlift (trap bar alebo klasický)",
+              "id": "squat",
+              "label": "A1",
+              "name": "Back squat (sila)",
               "category": "main",
               "sets": 5,
               "reps": 3,
-              "weightKg": 120.0,
+              "weightKg": 97.5,
               "weightType": "barbell_total",
               "targetRIR": "2",
               "tempo": "2-0-X",
-              "restSec": 180,
-              "restText": "3 min",
-              "cues": "Trap bar (ak je) alebo klasický mŕtvy ťah. Tyč nad stredom chodidla, lopatky nad tyčou, chrbát neutrálne, „vytlač zem“ nohami. Každé opakovanie z mŕtveho bodu (reset na zemi). Bez trhačiek, kým úchop drží – grip navyše.",
+              "restSec": 30,
+              "restText": "30 s → A2",
+              "cues": "RIR = TECHNICKÁ rezerva: počítaj len opakovania, ktoré by si dal bez prehnutia/zaguľatenia chrbta. Pred každým opakovaním nádych do brucha a zaťať. Pohľad 2–3 m pred seba. Hĺbka aspoň paralela, kolená smerom špičiek, brucho zaťaté. Dole kontrolovane, hore čo najrýchlejšie. Nie do zlyhania – drž cieľový RIR.",
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.85,
-              "warmupSets": "60×8 · 60×5 · 77.5×3 · 95×2 · 107.5×1",
-              "note": "Ak používaš trap bar, prvý týždeň over váhu – trap bar býva o 5–10 % silnejší. Zapíš, ktorú tyč používaš."
-            },
-            {
-              "id": "squat",
-              "label": "B1",
-              "name": "Back squat (udržiavanie)",
-              "category": "main",
-              "sets": 3,
-              "reps": 3,
-              "weightKg": 90.0,
-              "weightType": "barbell_total",
-              "targetRIR": "3",
-              "tempo": "2-0-X",
-              "restSec": 30,
-              "restText": "30 s → B2",
-              "cues": "Nohy len udržiavame: hĺbka aspoň paralela, hore výbušne, NIKDY do zlyhania (RIR ≥ 3).",
-              "logMode": "weight_reps_rir",
-              "isTest": false,
-              "pctE1RM": 0.83,
-              "warmupSets": "45×5 · 67.5×3",
-              "supersetGroup": "B"
+              "warmupSets": "20×8 · 45×5 · 62.5×3 · 77.5×2 · 87.5×1",
+              "supersetGroup": "A",
+              "note": "Ťažký drep raz týždenne. Nohy rastú hlavne z objemu – tu je málo sérií a málo opakovaní, takže rastie sila."
             },
             {
               "id": "squatjump",
-              "label": "B2",
+              "label": "A2",
               "name": "Squat jump – KONTRAST",
               "category": "power",
-              "sets": 3,
+              "sets": 5,
               "reps": 3,
               "weightKg": null,
               "weightType": "bodyweight",
               "targetRIR": "max. výška",
               "tempo": "výbušne",
               "restSec": 150,
-              "restText": "2–3 min → B1",
+              "restText": "2–3 min → A1",
               "cues": "Kontrast: 30–60 s po ťažkej sérii sprav výbušný cvik na max. rýchlosť. Ťažká séria „nabudí“ nervový systém a výbušnosť stúpne. Kvalita > počet. Výskok z polodrepu bez záťaže (ruky švihom). Dopad mäkko, reset, ďalší skok. Max. výška každého.",
               "logMode": "sets_only",
               "isTest": false,
-              "supersetGroup": "B"
+              "supersetGroup": "A"
+            },
+            {
+              "id": "deadlift",
+              "label": "B",
+              "name": "Deadlift (trap bar alebo klasický)",
+              "category": "main",
+              "sets": 4,
+              "reps": 3,
+              "weightKg": 140.0,
+              "weightType": "barbell_total",
+              "targetRIR": "2",
+              "tempo": "2-0-X",
+              "restSec": 180,
+              "restText": "3 min",
+              "cues": "ÚCHOP: rozcvička a 1. séria dvojitý nadhmat s magnéziom. Keď sa tyč začne šmýkať → hook grip alebo mixed grip (pri mixed striedaj, ktorá ruka je v podhmate, každú sériu). Trhačky len na poslednú sériu, ak úchop nevydrží. Opasok na pracovné série OK. HORE nezakláňaj trup ani hlavu – len vystri boky, zaťať zadok, pohľad pred seba. Pred ťahom vytiahni vôľu z tyče. Klasický mŕtvy ťah. Tyč nad stredom chodidla, lopatky nad tyčou, chrbát neutrálne, „vytlač zem“ nohami. Každé opakovanie z mŕtveho bodu (reset na zemi). Bez trhačiek, kým úchop drží – grip navyše.",
+              "logMode": "weight_reps_rir",
+              "isTest": false,
+              "pctE1RM": 0.85,
+              "warmupSets": "60×8 · 62.5×5 · 90×3 · 112.5×2 · 125×1",
+              "note": "Po ťažkých drepoch o sériu menej. Ak je prvá séria ťažšia než cieľový RIR, uber 5 %."
+            },
+            {
+              "id": "dlhold",
+              "label": "G",
+              "name": "Deadlift hold – dvojitý nadhmat (grip)",
+              "category": "grip",
+              "sets": 2,
+              "reps": "10–15 s",
+              "weightKg": 140.0,
+              "weightType": "barbell_total",
+              "targetRIR": "tesne pred pustením",
+              "tempo": "izometria",
+              "restSec": 90,
+              "restText": "90 s",
+              "cues": "Po pracovných sériách: tyč s pracovnou váhou vytiahni do stoja a drž dvojitým nadhmatom, bez trhačiek, opasku a mixed gripu. Magnézium áno. Keď 15 s ide ľahko, drž 20 s. Cieľ: časom ťahať ťažké série bez mixed gripu.",
+              "logMode": "time",
+              "isTest": false
             },
             {
               "id": "pallof",
@@ -3531,6 +3419,23 @@
           "timeHint": "kedykoľvek",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "z2_wed",
               "label": "1",
               "name": "Zóna 2 (švihadlo + shadowbox / chôdza do kopca / veslo)",
@@ -3575,6 +3480,23 @@
           "timeHint": "voľný deň",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "warmup_upper",
               "label": "0",
               "name": "Rozcvička – horná časť",
@@ -3615,7 +3537,7 @@
               "category": "main",
               "sets": 5,
               "reps": 3,
-              "weightKg": 17.5,
+              "weightKg": 27.5,
               "weightType": "added_to_bodyweight",
               "targetRIR": "2",
               "tempo": "2-0-X",
@@ -3625,7 +3547,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.85,
-              "warmupSets": "vis/opora 20 s · 3 opak. BW · 2 opak. +10 kg",
+              "warmupSets": "vis/opora 20 s · 3 opak. BW · 2 opak. +15 kg",
               "note": "Ak sa ozve rameno, skráť rozsah alebo nahraď close-grip bench pressom (rovnaké série a opakovania)."
             },
             {
@@ -3635,7 +3557,7 @@
               "category": "main",
               "sets": 4,
               "reps": 4,
-              "weightKg": 37.5,
+              "weightKg": 47.5,
               "weightType": "barbell_total",
               "targetRIR": "2",
               "tempo": "2-0-X",
@@ -3645,7 +3567,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.8,
-              "warmupSets": "20×5 · 27.5×3"
+              "warmupSets": "25×5 · 35×3"
             },
             {
               "id": "inclinedb",
@@ -3783,6 +3705,23 @@
           "timeHint": "dopoludnia",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "warmup_athletic",
               "label": "0",
               "name": "Rozcvička – Athletic",
@@ -3859,7 +3798,7 @@
               "category": "main",
               "sets": 5,
               "reps": 3,
-              "weightKg": 42.5,
+              "weightKg": 50.0,
               "weightType": "barbell_total",
               "targetRIR": "3",
               "tempo": "1-0-X",
@@ -3869,7 +3808,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.75,
-              "warmupSets": "20×5 · 32.5×3"
+              "warmupSets": "25×5 · 37.5×3"
             },
             {
               "id": "pendlay",
@@ -3952,6 +3891,23 @@
           "timeHint": "kedykoľvek",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "cond_sat",
               "label": "1",
               "name": "Kondícia (veslo / švihadlo / shadowbox / vrece)",
@@ -3996,6 +3952,23 @@
           "timeHint": "—",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "rest",
               "label": "—",
               "name": "Voľno – prechádzka 8–10 tis. krokov",
@@ -4019,7 +3992,7 @@
       ]
     },
     {
-      "week": 7,
+      "week": 5,
       "phase": "Sila 5 – vrchol",
       "startDate": "2027-01-18",
       "endDate": "2027-01-24",
@@ -4031,6 +4004,23 @@
           "type": "upper",
           "timeHint": "Dopoludnia / po škole. Večer box – technika.",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "warmup_upper",
               "label": "0",
@@ -4055,7 +4045,7 @@
               "category": "main",
               "sets": 4,
               "reps": 2,
-              "weightKg": 77.5,
+              "weightKg": 90.0,
               "weightType": "barbell_total",
               "targetRIR": "1–2",
               "tempo": "2-1-X",
@@ -4065,7 +4055,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.89,
-              "warmupSets": "20×8 · 35×5 · 50×3 · 62.5×2 · 70×1",
+              "warmupSets": "20×8 · 40×5 · 57.5×3 · 72.5×2 · 80×1",
               "supersetGroup": "A"
             },
             {
@@ -4093,7 +4083,7 @@
               "category": "main",
               "sets": 4,
               "reps": 3,
-              "weightKg": 7.5,
+              "weightKg": 10.0,
               "weightType": "added_to_bodyweight",
               "targetRIR": "1–2",
               "tempo": "2-0-X",
@@ -4186,6 +4176,23 @@
           "timeHint": "9:00–10:00 alebo popoludní",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "warmup_lower",
               "label": "0",
               "name": "Rozcvička – dolná časť",
@@ -4220,62 +4227,80 @@
               "isTest": false
             },
             {
-              "id": "deadlift",
-              "label": "A",
-              "name": "Deadlift (trap bar alebo klasický)",
+              "id": "squat",
+              "label": "A1",
+              "name": "Back squat (sila)",
               "category": "main",
               "sets": 4,
               "reps": 2,
-              "weightKg": 125.0,
+              "weightKg": 102.5,
               "weightType": "barbell_total",
               "targetRIR": "1–2",
               "tempo": "2-0-X",
-              "restSec": 180,
-              "restText": "3 min",
-              "cues": "Trap bar (ak je) alebo klasický mŕtvy ťah. Tyč nad stredom chodidla, lopatky nad tyčou, chrbát neutrálne, „vytlač zem“ nohami. Každé opakovanie z mŕtveho bodu (reset na zemi). Bez trhačiek, kým úchop drží – grip navyše.",
+              "restSec": 30,
+              "restText": "30 s → A2",
+              "cues": "RIR = TECHNICKÁ rezerva: počítaj len opakovania, ktoré by si dal bez prehnutia/zaguľatenia chrbta. Pred každým opakovaním nádych do brucha a zaťať. Pohľad 2–3 m pred seba. Hĺbka aspoň paralela, kolená smerom špičiek, brucho zaťaté. Dole kontrolovane, hore čo najrýchlejšie. Nie do zlyhania – drž cieľový RIR.",
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.89,
-              "warmupSets": "60×8 · 60×5 · 80×3 · 100×2 · 112.5×1",
-              "note": "Ak používaš trap bar, prvý týždeň over váhu – trap bar býva o 5–10 % silnejší. Zapíš, ktorú tyč používaš."
-            },
-            {
-              "id": "squat",
-              "label": "B1",
-              "name": "Back squat (udržiavanie)",
-              "category": "main",
-              "sets": 3,
-              "reps": 2,
-              "weightKg": 92.5,
-              "weightType": "barbell_total",
-              "targetRIR": "3",
-              "tempo": "2-0-X",
-              "restSec": 30,
-              "restText": "30 s → B2",
-              "cues": "Nohy len udržiavame: hĺbka aspoň paralela, hore výbušne, NIKDY do zlyhania (RIR ≥ 3).",
-              "logMode": "weight_reps_rir",
-              "isTest": false,
-              "pctE1RM": 0.86,
-              "warmupSets": "45×5 · 70×3",
-              "supersetGroup": "B"
+              "warmupSets": "20×8 · 45×5 · 67.5×3 · 82.5×2 · 92.5×1",
+              "supersetGroup": "A",
+              "note": "Ťažký drep raz týždenne. Nohy rastú hlavne z objemu – tu je málo sérií a málo opakovaní, takže rastie sila."
             },
             {
               "id": "squatjump",
-              "label": "B2",
+              "label": "A2",
               "name": "Squat jump – KONTRAST",
               "category": "power",
-              "sets": 3,
+              "sets": 4,
               "reps": 3,
               "weightKg": null,
               "weightType": "bodyweight",
               "targetRIR": "max. výška",
               "tempo": "výbušne",
               "restSec": 150,
-              "restText": "2–3 min → B1",
+              "restText": "2–3 min → A1",
               "cues": "Kontrast: 30–60 s po ťažkej sérii sprav výbušný cvik na max. rýchlosť. Ťažká séria „nabudí“ nervový systém a výbušnosť stúpne. Kvalita > počet. Výskok z polodrepu bez záťaže (ruky švihom). Dopad mäkko, reset, ďalší skok. Max. výška každého.",
               "logMode": "sets_only",
               "isTest": false,
-              "supersetGroup": "B"
+              "supersetGroup": "A"
+            },
+            {
+              "id": "deadlift",
+              "label": "B",
+              "name": "Deadlift (trap bar alebo klasický)",
+              "category": "main",
+              "sets": 3,
+              "reps": 2,
+              "weightKg": 147.5,
+              "weightType": "barbell_total",
+              "targetRIR": "1–2",
+              "tempo": "2-0-X",
+              "restSec": 180,
+              "restText": "3 min",
+              "cues": "ÚCHOP: rozcvička a 1. séria dvojitý nadhmat s magnéziom. Keď sa tyč začne šmýkať → hook grip alebo mixed grip (pri mixed striedaj, ktorá ruka je v podhmate, každú sériu). Trhačky len na poslednú sériu, ak úchop nevydrží. Opasok na pracovné série OK. HORE nezakláňaj trup ani hlavu – len vystri boky, zaťať zadok, pohľad pred seba. Pred ťahom vytiahni vôľu z tyče. Klasický mŕtvy ťah. Tyč nad stredom chodidla, lopatky nad tyčou, chrbát neutrálne, „vytlač zem“ nohami. Každé opakovanie z mŕtveho bodu (reset na zemi). Bez trhačiek, kým úchop drží – grip navyše.",
+              "logMode": "weight_reps_rir",
+              "isTest": false,
+              "pctE1RM": 0.89,
+              "warmupSets": "60×8 · 67.5×5 · 95×3 · 117.5×2 · 132.5×1",
+              "note": "Po ťažkých drepoch o sériu menej. Ak je prvá séria ťažšia než cieľový RIR, uber 5 %."
+            },
+            {
+              "id": "dlhold",
+              "label": "G",
+              "name": "Deadlift hold – dvojitý nadhmat (grip)",
+              "category": "grip",
+              "sets": 2,
+              "reps": "10–15 s",
+              "weightKg": 147.5,
+              "weightType": "barbell_total",
+              "targetRIR": "tesne pred pustením",
+              "tempo": "izometria",
+              "restSec": 90,
+              "restText": "90 s",
+              "cues": "Po pracovných sériách: tyč s pracovnou váhou vytiahni do stoja a drž dvojitým nadhmatom, bez trhačiek, opasku a mixed gripu. Magnézium áno. Keď 15 s ide ľahko, drž 20 s. Cieľ: časom ťahať ťažké série bez mixed gripu.",
+              "logMode": "time",
+              "isTest": false
             },
             {
               "id": "pallof",
@@ -4377,6 +4402,23 @@
           "timeHint": "kedykoľvek",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "z2_wed",
               "label": "1",
               "name": "Zóna 2 (švihadlo + shadowbox / chôdza do kopca / veslo)",
@@ -4421,6 +4463,23 @@
           "timeHint": "voľný deň",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "warmup_upper",
               "label": "0",
               "name": "Rozcvička – horná časť",
@@ -4461,7 +4520,7 @@
               "category": "main",
               "sets": 4,
               "reps": 2,
-              "weightKg": 22.5,
+              "weightKg": 32.5,
               "weightType": "added_to_bodyweight",
               "targetRIR": "1–2",
               "tempo": "2-0-X",
@@ -4471,7 +4530,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.89,
-              "warmupSets": "vis/opora 20 s · 3 opak. BW · 2 opak. +10 kg",
+              "warmupSets": "vis/opora 20 s · 3 opak. BW · 2 opak. +15 kg",
               "note": "Ak sa ozve rameno, skráť rozsah alebo nahraď close-grip bench pressom (rovnaké série a opakovania)."
             },
             {
@@ -4481,7 +4540,7 @@
               "category": "main",
               "sets": 3,
               "reps": 3,
-              "weightKg": 40.0,
+              "weightKg": 50.0,
               "weightType": "barbell_total",
               "targetRIR": "2",
               "tempo": "2-0-X",
@@ -4491,7 +4550,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.84,
-              "warmupSets": "20×5 · 30×3"
+              "warmupSets": "25×5 · 37.5×3"
             },
             {
               "id": "inclinedb",
@@ -4629,6 +4688,23 @@
           "timeHint": "dopoludnia",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "warmup_athletic",
               "label": "0",
               "name": "Rozcvička – Athletic",
@@ -4705,7 +4781,7 @@
               "category": "main",
               "sets": 4,
               "reps": 2,
-              "weightKg": 42.5,
+              "weightKg": 52.5,
               "weightType": "barbell_total",
               "targetRIR": "3",
               "tempo": "1-0-X",
@@ -4715,7 +4791,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.78,
-              "warmupSets": "20×5 · 32.5×3"
+              "warmupSets": "25×5 · 40×3"
             },
             {
               "id": "pendlay",
@@ -4798,6 +4874,23 @@
           "timeHint": "kedykoľvek",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "cond_sat",
               "label": "1",
               "name": "Kondícia (veslo / švihadlo / shadowbox / vrece)",
@@ -4842,6 +4935,23 @@
           "timeHint": "—",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "rest",
               "label": "—",
               "name": "Voľno – prechádzka 8–10 tis. krokov",
@@ -4865,7 +4975,7 @@
       ]
     },
     {
-      "week": 8,
+      "week": 6,
       "phase": "Deload + TEST",
       "startDate": "2027-01-25",
       "endDate": "2027-01-31",
@@ -4877,6 +4987,23 @@
           "type": "upper",
           "timeHint": "Dopoludnia / po škole. Večer box – technika.",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "warmup_upper",
               "label": "0",
@@ -4901,7 +5028,7 @@
               "category": "main",
               "sets": 3,
               "reps": 3,
-              "weightKg": 62.5,
+              "weightKg": 70.0,
               "weightType": "barbell_total",
               "targetRIR": "4",
               "tempo": "2-1-X",
@@ -4911,7 +5038,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.7,
-              "warmupSets": "20×8 · 27.5×5 · 40×3 · 50×2 · 55×1",
+              "warmupSets": "20×8 · 32.5×5 · 45×3 · 55×2 · 62.5×1",
               "supersetGroup": "A"
             },
             {
@@ -4939,7 +5066,7 @@
               "category": "test",
               "sets": 1,
               "reps": "2–4",
-              "weightKg": 77.5,
+              "weightKg": 87.5,
               "weightType": "barbell_total",
               "targetRIR": "1",
               "tempo": "2-0-X",
@@ -4975,7 +5102,7 @@
               "category": "test",
               "sets": 1,
               "reps": "2–4",
-              "weightKg": 5.0,
+              "weightKg": 7.5,
               "weightType": "added_to_bodyweight",
               "targetRIR": "1",
               "tempo": "2-0-X",
@@ -5066,6 +5193,23 @@
           "timeHint": "9:00–10:00 alebo popoludní",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "warmup_lower",
               "label": "0",
               "name": "Rozcvička – dolná časť",
@@ -5100,33 +5244,52 @@
               "isTest": false
             },
             {
-              "id": "deadlift",
-              "label": "A",
-              "name": "Deadlift (trap bar alebo klasický)",
+              "id": "squat",
+              "label": "A1",
+              "name": "Back squat (sila)",
               "category": "main",
               "sets": 3,
               "reps": 3,
-              "weightKg": 97.5,
+              "weightKg": 80.0,
               "weightType": "barbell_total",
               "targetRIR": "4",
               "tempo": "2-0-X",
-              "restSec": 180,
-              "restText": "3 min",
-              "cues": "Trap bar (ak je) alebo klasický mŕtvy ťah. Tyč nad stredom chodidla, lopatky nad tyčou, chrbát neutrálne, „vytlač zem“ nohami. Každé opakovanie z mŕtveho bodu (reset na zemi). Bez trhačiek, kým úchop drží – grip navyše.",
+              "restSec": 30,
+              "restText": "30 s → A2",
+              "cues": "RIR = TECHNICKÁ rezerva: počítaj len opakovania, ktoré by si dal bez prehnutia/zaguľatenia chrbta. Pred každým opakovaním nádych do brucha a zaťať. Pohľad 2–3 m pred seba. Hĺbka aspoň paralela, kolená smerom špičiek, brucho zaťaté. Dole kontrolovane, hore čo najrýchlejšie. Nie do zlyhania – drž cieľový RIR.",
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.7,
-              "warmupSets": "60×8 · 60×5 · 62.5×3 · 77.5×2 · 87.5×1",
-              "note": "Ak používaš trap bar, prvý týždeň over váhu – trap bar býva o 5–10 % silnejší. Zapíš, ktorú tyč používaš."
+              "warmupSets": "20×8 · 35×5 · 52.5×3 · 65×2 · 72.5×1",
+              "supersetGroup": "A",
+              "note": "Ťažký drep raz týždenne. Nohy rastú hlavne z objemu – tu je málo sérií a málo opakovaní, takže rastie sila."
             },
             {
-              "id": "test_deadlift",
+              "id": "squatjump",
+              "label": "A2",
+              "name": "Squat jump – KONTRAST",
+              "category": "power",
+              "sets": 3,
+              "reps": 3,
+              "weightKg": null,
+              "weightType": "bodyweight",
+              "targetRIR": "max. výška",
+              "tempo": "výbušne",
+              "restSec": 150,
+              "restText": "2–3 min → A1",
+              "cues": "Kontrast: 30–60 s po ťažkej sérii sprav výbušný cvik na max. rýchlosť. Ťažká séria „nabudí“ nervový systém a výbušnosť stúpne. Kvalita > počet. Výskok z polodrepu bez záťaže (ruky švihom). Dopad mäkko, reset, ďalší skok. Max. výška každého.",
+              "logMode": "sets_only",
+              "isTest": false,
+              "supersetGroup": "A"
+            },
+            {
+              "id": "test_squat",
               "label": "T",
-              "name": "TEST – Deadlift: 1 ťažká séria na 2–4 opak.",
+              "name": "TEST – Back squat: 1 ťažká séria na 2–4 opak.",
               "category": "test",
               "sets": 1,
               "reps": "2–4",
-              "weightKg": 122.5,
+              "weightKg": 100.0,
               "weightType": "barbell_total",
               "targetRIR": "1",
               "tempo": "2-0-X",
@@ -5137,42 +5300,58 @@
               "isTest": true
             },
             {
-              "id": "squat",
-              "label": "B1",
-              "name": "Back squat (udržiavanie)",
+              "id": "deadlift",
+              "label": "B",
+              "name": "Deadlift (trap bar alebo klasický)",
               "category": "main",
               "sets": 2,
               "reps": 3,
-              "weightKg": 70.0,
+              "weightKg": 115.0,
               "weightType": "barbell_total",
               "targetRIR": "4",
               "tempo": "2-0-X",
-              "restSec": 30,
-              "restText": "30 s → B2",
-              "cues": "Nohy len udržiavame: hĺbka aspoň paralela, hore výbušne, NIKDY do zlyhania (RIR ≥ 3).",
+              "restSec": 180,
+              "restText": "3 min",
+              "cues": "ÚCHOP: rozcvička a 1. séria dvojitý nadhmat s magnéziom. Keď sa tyč začne šmýkať → hook grip alebo mixed grip (pri mixed striedaj, ktorá ruka je v podhmate, každú sériu). Trhačky len na poslednú sériu, ak úchop nevydrží. Opasok na pracovné série OK. HORE nezakláňaj trup ani hlavu – len vystri boky, zaťať zadok, pohľad pred seba. Pred ťahom vytiahni vôľu z tyče. Klasický mŕtvy ťah. Tyč nad stredom chodidla, lopatky nad tyčou, chrbát neutrálne, „vytlač zem“ nohami. Každé opakovanie z mŕtveho bodu (reset na zemi). Bez trhačiek, kým úchop drží – grip navyše.",
               "logMode": "weight_reps_rir",
               "isTest": false,
-              "pctE1RM": 0.65,
-              "warmupSets": "35×5 · 52.5×3",
-              "supersetGroup": "B"
+              "pctE1RM": 0.7,
+              "warmupSets": "60×8 · 60×5 · 75×3 · 92.5×2 · 102.5×1",
+              "note": "Po ťažkých drepoch o sériu menej. Ak je prvá séria ťažšia než cieľový RIR, uber 5 %."
             },
             {
-              "id": "squatjump",
-              "label": "B2",
-              "name": "Squat jump – KONTRAST",
-              "category": "power",
+              "id": "test_deadlift",
+              "label": "T",
+              "name": "TEST – Deadlift: 1 ťažká séria na 2–4 opak.",
+              "category": "test",
+              "sets": 1,
+              "reps": "2–4",
+              "weightKg": 142.5,
+              "weightType": "barbell_total",
+              "targetRIR": "1",
+              "tempo": "2-0-X",
+              "restSec": 240,
+              "restText": "3–4 min pred",
+              "cues": "Váha je orientačná (≈3 opak. pri RIR 1). Po 1–2 prípravných sériách (85 % ×1). Zastav sa s 1 opak. v zásobe – nie do zlyhania. Ak ide ľahko, ďalší pokus +5 % (max. 2 pokusy). Zapíš váhu, opak. a RIR.",
+              "logMode": "weight_reps_rir",
+              "isTest": true
+            },
+            {
+              "id": "dlhold",
+              "label": "G",
+              "name": "Deadlift hold – dvojitý nadhmat (grip)",
+              "category": "grip",
               "sets": 2,
-              "reps": 3,
-              "weightKg": null,
-              "weightType": "bodyweight",
-              "targetRIR": "max. výška",
-              "tempo": "výbušne",
-              "restSec": 150,
-              "restText": "2–3 min → B1",
-              "cues": "Kontrast: 30–60 s po ťažkej sérii sprav výbušný cvik na max. rýchlosť. Ťažká séria „nabudí“ nervový systém a výbušnosť stúpne. Kvalita > počet. Výskok z polodrepu bez záťaže (ruky švihom). Dopad mäkko, reset, ďalší skok. Max. výška každého.",
-              "logMode": "sets_only",
-              "isTest": false,
-              "supersetGroup": "B"
+              "reps": "10–15 s",
+              "weightKg": 115.0,
+              "weightType": "barbell_total",
+              "targetRIR": "tesne pred pustením",
+              "tempo": "izometria",
+              "restSec": 90,
+              "restText": "90 s",
+              "cues": "Po pracovných sériách: tyč s pracovnou váhou vytiahni do stoja a drž dvojitým nadhmatom, bez trhačiek, opasku a mixed gripu. Magnézium áno. Keď 15 s ide ľahko, drž 20 s. Cieľ: časom ťahať ťažké série bez mixed gripu.",
+              "logMode": "time",
+              "isTest": false
             },
             {
               "id": "pallof",
@@ -5274,6 +5453,23 @@
           "timeHint": "kedykoľvek",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "z2_wed",
               "label": "1",
               "name": "Zóna 2 (švihadlo + shadowbox / chôdza do kopca / veslo)",
@@ -5318,6 +5514,23 @@
           "timeHint": "voľný deň",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "warmup_upper",
               "label": "0",
               "name": "Rozcvička – horná časť",
@@ -5358,7 +5571,7 @@
               "category": "main",
               "sets": 3,
               "reps": 3,
-              "weightKg": 0.0,
+              "weightKg": 7.5,
               "weightType": "added_to_bodyweight",
               "targetRIR": "4",
               "tempo": "2-0-X",
@@ -5368,7 +5581,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.7,
-              "warmupSets": "vis/opora 20 s · 3 opak. BW",
+              "warmupSets": "vis/opora 20 s · 3 opak. BW · 2 opak. +5 kg",
               "note": "Ak sa ozve rameno, skráť rozsah alebo nahraď close-grip bench pressom (rovnaké série a opakovania)."
             },
             {
@@ -5378,7 +5591,7 @@
               "category": "test",
               "sets": 1,
               "reps": "2–4",
-              "weightKg": 20.0,
+              "weightKg": 30.0,
               "weightType": "added_to_bodyweight",
               "targetRIR": "1",
               "tempo": "2-0-X",
@@ -5395,7 +5608,7 @@
               "category": "main",
               "sets": 2,
               "reps": 5,
-              "weightKg": 30.0,
+              "weightKg": 37.5,
               "weightType": "barbell_total",
               "targetRIR": "4",
               "tempo": "2-0-X",
@@ -5405,7 +5618,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.65,
-              "warmupSets": "20×5 · 22.5×3"
+              "warmupSets": "20×5 · 27.5×3"
             },
             {
               "id": "test_ohp",
@@ -5414,7 +5627,7 @@
               "category": "test",
               "sets": 1,
               "reps": "2–4",
-              "weightKg": 42.5,
+              "weightKg": 50.0,
               "weightType": "barbell_total",
               "targetRIR": "1",
               "tempo": "2-0-X",
@@ -5560,6 +5773,23 @@
           "timeHint": "dopoludnia",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "warmup_athletic",
               "label": "0",
               "name": "Rozcvička – Athletic",
@@ -5636,7 +5866,7 @@
               "category": "main",
               "sets": 3,
               "reps": 3,
-              "weightKg": 32.5,
+              "weightKg": 40.0,
               "weightType": "barbell_total",
               "targetRIR": "4",
               "tempo": "1-0-X",
@@ -5646,7 +5876,7 @@
               "logMode": "weight_reps_rir",
               "isTest": false,
               "pctE1RM": 0.6,
-              "warmupSets": "20×5 · 25×3"
+              "warmupSets": "20×5 · 30×3"
             },
             {
               "id": "pendlay",
@@ -5729,6 +5959,23 @@
           "timeHint": "kedykoľvek",
           "exercises": [
             {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
+            {
               "id": "cond_sat",
               "label": "1",
               "name": "Kondícia (veslo / švihadlo / shadowbox / vrece)",
@@ -5772,6 +6019,23 @@
           "type": "rest",
           "timeHint": "—",
           "exercises": [
+            {
+              "id": "morning",
+              "label": "R",
+              "name": "Ranná rutina",
+              "category": "mobility",
+              "sets": 1,
+              "reps": "10 min",
+              "weightKg": null,
+              "weightType": "none",
+              "targetRIR": null,
+              "tempo": null,
+              "restSec": 0,
+              "restText": "—",
+              "cues": "Ranná rutina (~10 min, hneď po zobudení): 1) Váženie nalačno po WC → zapíš do Váhy. 2) 0,5 l vody + 1–2 min denné svetlo (okno/balkón). 3) Cat-cow 8×. 4) 90/90 hip switches 8×. 5) World's greatest stretch 4× / strana. 6) Couch stretch 30 s / strana. 7) Thoracic open book 6× / strana. 8) Wall slides 10× + band pull-apart 15× (ramená, pravé rameno). 9) Hlboký drep – výdrž 45 s (päty na zemi). 10) Dead bug 2 × 8 / strana. 11) Chin tucks 10× + pomalé rotácie hlavy 5× / strana. 12) Dýchanie bránicou 1 min (nádych 4 s, výdych 6 s). Bez bolesti, pomaly. Aj v deň voľna a aj keď nestíhaš (vtedy aspoň body 1, 3, 6, 9, 12 – 4 min).",
+              "logMode": "check",
+              "isTest": false
+            },
             {
               "id": "rest",
               "label": "—",

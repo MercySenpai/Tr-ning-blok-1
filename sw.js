@@ -1,12 +1,12 @@
 // Service worker: appka funguje offline.
 // Pri každej zmene súborov zvýš číslo verzie nižšie, aby si telefón stiahol nové súbory.
 // (Nový plan.json sa načíta aj bez toho – súbory sa ťahajú najprv zo siete.)
-const VERZIA = 'trening-v6';
+const VERZIA = 'trening-v7';
 const SUBORY = ['./', 'index.html', 'style.css', 'app.js', 'plan.json',
   'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(VERZIA).then(c => c.addAll(SUBORY)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERZIA).then(c => c.addAll(SUBORY.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
