@@ -416,11 +416,12 @@ function kresliPlan() {
   let html = `<small class="dim">${h(plan.meta.title)}</small><h1>Plán</h1>
     <div class="seg">${plan.weeks.map((x, i) => `<button data-w="${i}" class="${i === stav.week ? 'on' : ''}">T${x.week}</button>`).join('')}</div>
     <div class="dim"><b style="color:var(--text)">${h(w.phase)}</b> · ${datSk(w.startDate)}–${datSk(w.endDate)}<br>${h(w.note)}</div>`;
+  const kolo = tyzdneSHistoriou(plan).find(x => x.kolo && x.week === w.week);
   html += w.days.map((x, i) => {
-    const s = stavDna(x);
+    const s = stavDna(x), k1 = s === 'none' && kolo?.days[i], zap = k1 && stavDna(k1) !== 'none'; // T1 zapísaný len v 1. kole
     return `<button class="day${x.date === d0 ? ' today' : ''}${stav.planOpen === i ? ' open' : ''}" data-d="${i}"><span class="wd t-${h(x.type)}">${DNI[x.dayIndex]}</span>
       <span>${h(x.title)}<span class="dim">${datSk(x.date)}${x.timeHint && x.timeHint !== '—' ? ' · ' + h(x.timeHint) : ''}</span></span>
-      <span class="badge ${s}">${{ none: '–', half: 'rozpracované', full: 'hotovo' }[s]}</span></button>${stav.planOpen === i ? zoznamDna(x, i) : ''}`;
+      <span class="badge ${zap ? 'full' : s}">${zap ? 'zapísané ' + datSk(k1.date) : { none: '–', half: 'rozpracované', full: 'hotovo' }[s]}</span></button>${stav.planOpen === i ? zoznamDna(x, i) : ''}`;
   }).join('');
   if (plan.meta.rules?.length) html += `<details open><summary>📋 Pravidlá bloku</summary><div><ul class="rules">${plan.meta.rules.map(r => `<li>${h(r)}</li>`).join('')}</ul></div></details>`;
   if (plan.meta.heartRate) html += `<details><summary>❤️ Tepové zóny</summary><div>${Object.entries(plan.meta.heartRate).map(([k, v]) => `${k === 'zone2' ? 'Zóna 2' : k === 'intervals' ? 'Intervaly' : h(k)}: <b>${h(v)}</b>`).join('<br>')}</div></details>`;
@@ -481,7 +482,8 @@ function presunDoB2(p) {
   let presuny = [], nejasne = [];
   for (const P in podlaDna) {
     const c = data.cas[P]; if (!c || P < '2026-12-07') continue; // 7. 12. = začiatok starého plánu Bloku 2
-    const R = isoDat(new Date(c.start)), K = isoDat(new Date(c.end));
+    const K = isoDat(new Date(c.end)), zac = isoDat(new Date(c.start));
+    const R = zac < B2.od ? K : zac; // prvé ťuknutie pred 14. 12., tréning dokončený až v 1. kole → platí koniec
     if (R === P || R < B2.od || R > B2.presunDo) continue;
     if (pondelok(R) !== pondelok(K)) { nejasne.push(P); continue; } // odškrtávané v dvoch týždňoch – nehádaj
     const hlavne = podlaDna[P].filter(id => id !== RANNA && !/^(warmup|cooldown)/.test(id)), ids = hlavne.length ? hlavne : podlaDna[P];
